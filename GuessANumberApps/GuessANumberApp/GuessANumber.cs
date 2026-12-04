@@ -16,7 +16,7 @@ namespace GuessANumberApp
         }
         private void btnCheck_Click(object sender, EventArgs e)
         {
-            int userGuess;
+             int userGuess;
             if (!int.TryParse(txtGuess.Text, out userGuess))
             {
                 MessageBox.Show("Please enter a valid number.");
