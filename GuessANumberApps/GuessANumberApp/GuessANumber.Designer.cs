@@ -32,8 +32,8 @@
             this.txtGuess = new System.Windows.Forms.TextBox();
             this.btnCheck = new System.Windows.Forms.Button();
             this.lblGuesses = new System.Windows.Forms.Label();
-            this.picFeedback = new System.Windows.Forms.PictureBox();
-            ((System.ComponentModel.ISupportInitialize)(this.picFeedback)).BeginInit();
+            this.rtxtLog = new System.Windows.Forms.RichTextBox();
+            this.btnReset = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // lblInstruction
@@ -71,29 +71,37 @@
             this.lblGuesses.TabIndex = 3;
             this.lblGuesses.Text = "Number of guesses";
             // 
-            // picFeedback
+            // rtxtLog
             // 
-            this.picFeedback.BackColor = System.Drawing.Color.White;
-            this.picFeedback.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.picFeedback.Location = new System.Drawing.Point(230, 12);
-            this.picFeedback.Name = "picFeedback";
-            this.picFeedback.Size = new System.Drawing.Size(144, 158);
-            this.picFeedback.TabIndex = 4;
-            this.picFeedback.TabStop = false;
+            this.rtxtLog.Location = new System.Drawing.Point(272, 12);
+            this.rtxtLog.Name = "rtxtLog";
+            this.rtxtLog.Size = new System.Drawing.Size(181, 249);
+            this.rtxtLog.TabIndex = 5;
+            this.rtxtLog.Text = "";
+            // 
+            // btnReset
+            // 
+            this.btnReset.Location = new System.Drawing.Point(15, 150);
+            this.btnReset.Name = "btnReset";
+            this.btnReset.Size = new System.Drawing.Size(75, 23);
+            this.btnReset.TabIndex = 6;
+            this.btnReset.Text = "reset";
+            this.btnReset.UseVisualStyleBackColor = true;
+            this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
             // 
             // GuessANumberR
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(386, 182);
-            this.Controls.Add(this.picFeedback);
+            this.ClientSize = new System.Drawing.Size(729, 295);
+            this.Controls.Add(this.btnReset);
+            this.Controls.Add(this.rtxtLog);
             this.Controls.Add(this.lblGuesses);
             this.Controls.Add(this.btnCheck);
             this.Controls.Add(this.txtGuess);
             this.Controls.Add(this.lblInstruction);
             this.Name = "GuessANumberR";
             this.Text = "Form1";
-            ((System.ComponentModel.ISupportInitialize)(this.picFeedback)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -105,7 +113,8 @@
         private System.Windows.Forms.TextBox txtGuess;
         private System.Windows.Forms.Button btnCheck;
         private System.Windows.Forms.Label lblGuesses;
-        private System.Windows.Forms.PictureBox picFeedback;
+        private System.Windows.Forms.RichTextBox rtxtLog;
+        private System.Windows.Forms.Button btnReset;
     }
 }
 
